@@ -49,3 +49,13 @@ The tests read these fields of a state:
 | `piles` | A pair of tuples: the cards each player has taken. |
 | `sweeps` | A pair: the points each player has earned from sweeps so far. |
 | `player` | Whose turn it is, `0` or `1`. |
+
+## License
+
+This project is licensed under the MIT + No Capture License
+(MITNC-1.1).
+
+We support reciprocal access to AI research and development
+capabilities.
+
+See [LICENSE](LICENSE) for the full terms.
